@@ -8,7 +8,7 @@ y = np.array([1.0, 4.0, 7.0, 10.0])
 
 w = 0
 b = 0
-paso = 0.01
+paso = 0.1
 
 z = w * x + b   # han de ser 4 porque hay 4 salidas
 a = z - y       # han de ser 4 porque hay 4 salidas
