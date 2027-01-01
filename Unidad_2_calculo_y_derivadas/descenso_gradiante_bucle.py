@@ -1,7 +1,7 @@
 import numpy as np
 
 # ejercicio calculando error simple funcion loss y derivadas con actualizaciones 
-# de pesos en un bucle 1000veces para ver su afinación
+# de pesos en un bucle 1000 veces para ver su afinación
 
 x = np.array([1.0, 2.0, 3.0, 4.0 ])
 y = np.array([1.0, 4.0, 7.0, 10.0])
@@ -28,6 +28,7 @@ for j in paso:
 
         w = w - (j * P_w)
         b = b - (j * P_b)
+        
 """
 Resultados =
 Tasa	En el paso 900	                        Qué pasa

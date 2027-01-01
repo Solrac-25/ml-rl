@@ -12,8 +12,9 @@ for i in range(1, 5):
     a = z - y
     L = torch.mean(a ** 2)  # este valor es solo uno por lo que se saca la media de todos los valores
 
-    L.backward()    # se sacan los gradiantes desde L hacia atras
-
+    L.backward()    # se sacan los gradiantes desde L hacia atras dl/dw y dl/db en este caso
+    
+                          # detalle de python si quieres que solo se vean 2 decimales haz el :.2f como aqui->
     print(f"Valores de w: {w:.2f}; b:{b:.2f}; L= {L:.2f};") # imprimelos valores y el :.2f hace que se redondee a solo dos decimales
     print(f"El valor del gradiante de w: {w.grad:.2f} y el gradiante de b: {b.grad:.2f}\n") 
     # b se ha de acercar a -2 y w a 3 en 4 pasos no se acerca mucho pero si se hacen mas se van acercando 

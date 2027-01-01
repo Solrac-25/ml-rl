@@ -2,7 +2,8 @@ import numpy as np
 
 celsius = np.array([10.0, 20.0, 30.0])
 farenheit = celsius * 1.8 + 32 # esto multiplicara y sumara a cada elemento individualmente
-media_farenheit = np.mean(farenheit)
+media_farenheit = np.mean(farenheit)    #np.mean calcula el promedio de los numeros que le das como parametros
+
 print(F"El array de numeros traspasados a farenheit es: {farenheit} y su media es: {media_farenheit}")
 
 """

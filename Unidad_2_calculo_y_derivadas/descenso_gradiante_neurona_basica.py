@@ -6,12 +6,12 @@ import numpy as np
 x = np.array([1.0, 2.0, 3.0, 4.0 ])
 y = np.array([1.0, 4.0, 7.0, 10.0])
 
-w = 0
-b = 0
+w = 0       # peso inicial 
+b = 0       # bias inicial
 paso = 0.1
 
-z = w * x + b   # han de ser 4 porque hay 4 salidas
-a = z - y       # han de ser 4 porque hay 4 salidas
+z = w * x + b   # han de ser un array de 4 numeros porque hay 4 salidas
+a = z - y       # han de ser un array de 4 numeros porque hay 4 salidas
 L = np.mean(a ** 2)
 
 P_w = np.mean(2 * a * x)               # la derivada/pendiente de weight

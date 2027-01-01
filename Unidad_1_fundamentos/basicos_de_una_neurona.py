@@ -1,5 +1,5 @@
 import numpy as np
-import torch    # para el segundo ejercicio no necesario en el primero
+import torch    # para el segundo ejercicio es necesario en el primero no lo es
 
 # ejercicio de meter inputs a una neurona formula = z= w * x + b
 
