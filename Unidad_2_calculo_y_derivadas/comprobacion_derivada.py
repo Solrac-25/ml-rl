@@ -17,7 +17,8 @@ P_w = np.mean(2 * x * a)
 P_b = np.mean(2 * a)
 P_w_num = (np.mean((((w + h) * x + b) - y) ** 2) - L) / h       # con esto no se entrena solo es para entender como va una derivada por dentro 
 P_b_num = (np.mean(((w * x + (b + h)) - y) ** 2) - L) / h       # es para comprobar que no has hecho mal tu formula de derivada
-print(f"La pendiente_w_numerico es {P_w_num} y la pendiente_b_numerico es {P_b_num}")    # imprime los pesos y bias cada 100 pasos 
+print(f"La pendiente_w_numerico es {P_w_num} y la pendiente_b_numerico es {P_b_num}")    # imprime los pesos y bias 
+print(f"La pendiente_w es {P_w} y la pendiente_b es {P_b}")
 
 w = w - (h * P_w)
 b = b - (h * P_b)

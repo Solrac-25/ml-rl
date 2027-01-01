@@ -7,7 +7,7 @@ media_farenheit = np.mean(farenheit)    #np.mean calcula el promedio de los nume
 print(F"El array de numeros traspasados a farenheit es: {farenheit} y su media es: {media_farenheit}")
 
 """
-Un poco de teoria cuando estas multiplicando arrays normales en python te da error de compilacion:
+Un poco de teoria cuando estas multiplicando arrays normales en python te da Typeerror:
 coso = [1, 2]
 cosero = [2, 1]
 print (coso * cosero)
